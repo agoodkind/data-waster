@@ -35,7 +35,7 @@
     "eslint-plugin-react-refresh": "^0.5.8",
     "favicons": "^7.3.1",
     "globals": "^17.15.0",
-    "playwright": "^1.66.0",
+    "playwright": "^1.66.1",
     "prettier": "3.10.3",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.76.0",
@@ -43,7 +43,7 @@
     "vike-react": "^0.6.35",
     "vite": "^8.4.4",
     "vitest": "^4.1.11",
-    "wrangler": "^4.175.0"
+    "wrangler": "^4.176.0"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
